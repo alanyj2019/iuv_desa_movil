@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="description" content="PWA que muestra la hora actual y la actualiza cada segundo." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Reloj PWA</title>
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <img src="logo_iuv.png" alt="Logo IUV" class="logo">
+    </header>
+
+    <section class="clock-card">
+      <p class="label">Hora actual del sistema</p>
+      <h1 id="clock" class="clock" aria-live="polite">00:00:00</h1>
+      <p id="date" class="date"></p>
+
+      <button id="installBtn" class="install-btn" hidden>
+        Instalar en dispositivo
+      </button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

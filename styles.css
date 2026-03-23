@@ -1,0 +1,107 @@
+/* Estilos principales de la PWA Reloj */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-start: #0f172a;
+  --bg-end: #1e293b;
+  --card: rgba(255, 255, 255, 0.08);
+  --text-main: #f8fafc;
+  --text-soft: #cbd5e1;
+  --accent: #38bdf8;
+  --shadow: 0 20px 45px rgba(0, 0, 0, 0.28);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text-main);
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+}
+
+.app {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.clock-card {
+  width: min(92vw, 460px);
+  padding: 32px 24px;
+  border-radius: 24px;
+  background: var(--card);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.label {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.clock {
+  margin: 0;
+  font-size: clamp(2.7rem, 10vw, 4.5rem);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.date {
+  margin: 14px 0 0;
+  color: var(--text-soft);
+  font-size: 1rem;
+}
+
+.header {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.logo {
+  width: 140px;
+  border-radius: 10px;
+}
+
+.install-btn {
+  margin-top: 22px;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #0f172a;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.install-btn:hover {
+  transform: translateY(-1px);
+}
+
+.install-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .clock-card {
+    padding: 28px 18px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  .install-btn {
+    width: 100%;
+  }
+}
